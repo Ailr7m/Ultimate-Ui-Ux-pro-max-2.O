@@ -21,6 +21,7 @@
 
 ---
 
+
 > ### ⚠️ The problem
 >
 > In the vibe-coding era, the bottleneck is no longer *can the AI build it* — it's *does the output look like every other LLM-generated site*. Bland indigo gradients. Default Inter. Centered hero with one H1, one subhead, two buttons. Glass cards with no depth. **No reference research. No debate. No soul.**
